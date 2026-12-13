@@ -22,7 +22,11 @@ h2 { font-size: 2.2em; }
 h3 { font-size: 2em; }
 h4 { font-size: 1.5em; }
 
-p, ul { font-size: 1.2em; line-height: 1.4em; color: #352f36; }
+p ul { font-size: 1.2em; line-height: 1.4em; color: #352f36; }
+ul { line-height: 1.5em; }
+ul ul { font-size: 0.9em; }
+
+strong { color:#5c774c;}
 
 nav ul, footer ul { font-size: 1em; font-family: 'Comfortaa', sans-serif; padding: 0px; list-style: none; font-weight: bold; }
 nav ul li, footer ul li { display: inline; margin-right: 20px; }
