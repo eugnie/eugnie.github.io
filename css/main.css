@@ -37,3 +37,19 @@ footer { border-top: 1px solid #d5d5d5; font-size: .8em; }
     background:#dcdede;
 }
 
+/*Columns*/
+.column1to3 {
+    float: left;
+    width: 25%;
+    padding: 10px;
+}
+.column2to3 {
+    float: right;
+    width: 75%;
+    padding: 10px;
+}
+.row:after {
+    content: "";
+    display: table;
+    clear: both;
+}
